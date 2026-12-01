@@ -1,8 +1,8 @@
 class Negi < Formula
   desc "Phone remote for tmux and the Mac's screen, over your tailnet"
   homepage "https://github.com/rifuki/negi"
-  url "https://github.com/rifuki/negi/releases/download/v0.2.37/negi-0.2.37-darwin-arm64.tar.gz"
-  sha256 "3f098a21b99343cf40862f0f33fffd71a17b03d4871dd2b8dfa767f0f505cb80"
+  url "https://github.com/rifuki/negi/releases/download/v0.2.38/negi-0.2.38-darwin-arm64.tar.gz"
+  sha256 "1fea86f86bd4a08ca9aabfd92708f3e75642668d4daa03bffbdd34427b872999"
   license "MIT"
 
   depends_on arch: :arm64
